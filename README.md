@@ -111,7 +111,7 @@ npm run dev
 
 | Home Page | Shop Page | Admin Dashboard | Footer |
 | :---: | :---: | :---: | :---: |
-| ![Home](./screenshots/Home.png) | ![Shop](./screenshots/Shop.png) | ![Admin](./screenshots/Admin.png) | ![Footer](./screenshots/Footer.png) |
+| ![Home](./screenshots/home.png) | ![Shop](./screenshots/shop.png) | ![Admin](./screenshots/admin.png) | ![Footer](./screenshots/footer.png) |
 
 ---
 
