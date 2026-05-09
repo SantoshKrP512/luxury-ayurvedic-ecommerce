@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+:root {
+  --background: #F9F6EE; /* Creamy White */
+  --foreground: #1B3022; /* Deep Forest */
+  
+  --card: 0 0% 100%;
+  --card-foreground: 20 14.3% 4.1%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 20 14.3% 4.1%;
+  --primary: 153 29% 15%;
+  --primary-foreground: 60 9.1% 97.8%;
+  --secondary: 76 26% 48%;
+  --secondary-foreground: 153 29% 15%;
+  --muted: 38 45% 80%;
+  --muted-foreground: 25 5.3% 44.7%;
+  --accent: 28 55% 46%;
+  --accent-foreground: 60 9.1% 97.8%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 60 9.1% 97.8%;
+  --border: 38 45% 80%;
+  --input: 38 45% 80%;
+  --ring: 153 29% 15%;
+  --radius: 0.75rem;
+  --shadow-color: rgba(27, 48, 34, 0.1);
+}
+
+.dark {
+  --background: #0D1610; /* Very Dark Forest */
+  --foreground: #F9F6EE; /* Creamy White */
+  
+  --card: 153 29% 10%;
+  --card-foreground: 60 9.1% 97.8%;
+  --popover: 153 29% 10%;
+  --popover-foreground: 60 9.1% 97.8%;
+  --primary: 60 9.1% 97.8%;
+  --primary-foreground: 153 29% 15%;
+  --secondary: 76 26% 38%;
+  --secondary-foreground: 60 9.1% 97.8%;
+  --muted: 153 29% 20%;
+  --muted-foreground: 60 9.1% 70%;
+  --accent: 28 55% 46%;
+  --accent-foreground: 60 9.1% 97.8%;
+  --border: 153 29% 20%;
+  --input: 153 29% 20%;
+  --ring: 60 9.1% 97.8%;
+  --shadow-color: rgba(0, 0, 0, 0.4);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-background/70 backdrop-blur-md border border-foreground/10;
+  }
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-xl border border-white/10;
+  }
+  .luxury-shadow {
+    box-shadow: 0 10px 30px -10px var(--shadow-color, rgba(27, 48, 34, 0.1));
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-secondary/30 rounded-full hover:bg-secondary/50 transition-colors;
+}
