@@ -108,7 +108,6 @@ npm run dev
 
 ## 📸 Screenshots
 
-
 | Home Page | Shop Page | Admin Dashboard | Footer |
 | :---: | :---: | :---: | :---: |
 | ![Home](./screenshots/home.png) | ![Shop](./screenshots/shop.png) | ![Admin](./screenshots/admin.png) | ![Footer](./screenshots/footer.png) |
