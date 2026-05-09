@@ -108,11 +108,10 @@ npm run dev
 
 ## 📸 Screenshots
 
-*(Add your premium screenshots here)*
 
 | Home Page | Admin Dashboard |
 | :---: | :---: |
-| ![Home](https://via.placeholder.com/800x450?text=Luxury+Home+Page) | ![Admin](https://via.placeholder.com/800x450?text=SaaS+Admin+Panel) |
+| ![Home](./screenshots/home.png) | ![Admin](./screenshots/admin.png) |
 
 ---
 
